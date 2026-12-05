@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import HillVideoModal from '../components/HillVideoModal.jsx';
 import { IconAnatomy, IconPhysiology, IconBiochemistry, IconNeuroscience, IconArrowRight, IconPlay, LEVELS } from '../components/Icons.jsx';
 
-const CDN = 'https://pub-f4f030961eab45ada12b3d35525b2379.r2.dev';
+const CDN = 'https://files.connectomicmedicalacademy.com';
 const HILLS = [
   { label: '1 · Known → Unknown', url: `${CDN}/The First Hill.mp4` },
   { label: '2 · Central Point', url: `${CDN}/The Second Hill.mp4` },
